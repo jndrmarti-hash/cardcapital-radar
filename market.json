@@ -1,1 +1,1949 @@
-{"updated": null, "cards": [{"name": "Charizard 001/30 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Lugia 029/30 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Magikarp 030/30 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Pikachu ex 149/128 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Gengar ex 154/128 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Mew ex 152/128 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Articuno 132/128 — 30 aniversario", "pc": null, "cm": null, "change7": null}, {"name": "Umbreon VMAX 215/203 — Evolving Skies", "pc": null, "cm": null, "change7": null}, {"name": "Giratina V 186/196 — Lost Origin", "pc": null, "cm": null, "change7": null}, {"name": "Gengar VMAX 271/264 — Fusion Strike", "pc": null, "cm": null, "change7": null}, {"name": "Magikarp 203/193 — Paldea Evolved", "pc": null, "cm": null, "change7": null}, {"name": "Charizard ex 199/165 — 151", "pc": null, "cm": null, "change7": null}, {"name": "Lugia V 186/195 — Silver Tempest", "pc": null, "cm": null, "change7": null}], "alerts": []}
+{
+  "updated": "2026-12-07T01:29:50+0100",
+  "cards": [
+    {
+      "id": 909513,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2600
+        }
+      ],
+      "trend": 2600,
+      "low": 1050,
+      "avg1": 2600,
+      "avg7": 2600,
+      "avg30": 2600,
+      "cm": 2600,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 909514,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2500
+        }
+      ],
+      "trend": 2500,
+      "low": 2500,
+      "avg1": 2500,
+      "avg7": 2500,
+      "avg30": 2500,
+      "cm": 2500,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 909512,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1550
+        }
+      ],
+      "trend": 1550,
+      "low": 1200,
+      "avg1": 1550,
+      "avg7": 2200,
+      "avg30": 2200,
+      "cm": 1550,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 909510,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2293.01
+        }
+      ],
+      "trend": 2293.01,
+      "low": 2000,
+      "avg1": 0.02,
+      "avg7": 2112.38,
+      "avg30": 2284.65,
+      "cm": 2293.01,
+      "pc": null,
+      "signal": -7.5
+    },
+    {
+      "id": 909511,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1859.95
+        }
+      ],
+      "trend": 1859.95,
+      "low": 2000,
+      "avg1": 975.01,
+      "avg7": 2062.88,
+      "avg30": 2320.94,
+      "cm": 1859.95,
+      "pc": null,
+      "signal": -11.1
+    },
+    {
+      "id": 909509,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1942.47
+        }
+      ],
+      "trend": 1942.47,
+      "low": 2200,
+      "avg1": 0.02,
+      "avg7": 2026.67,
+      "avg30": 2716.45,
+      "cm": 1942.47,
+      "pc": null,
+      "signal": -25.4
+    },
+    {
+      "id": 909519,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6603,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1399
+        }
+      ],
+      "trend": 1399,
+      "low": 1448.98,
+      "avg1": 1399,
+      "avg7": 1399,
+      "avg30": 1399,
+      "cm": 1399,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 909520,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6603,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1399
+        }
+      ],
+      "trend": 1399,
+      "low": 1600,
+      "avg1": 1399,
+      "avg7": 1399,
+      "avg30": 1399,
+      "cm": 1399,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 909518,
+      "name": "Mew [Psychic | 30C]",
+      "expansion": 6603,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1300
+        }
+      ],
+      "trend": 1300,
+      "low": 1100,
+      "avg1": 1300,
+      "avg7": 1300,
+      "avg30": 1300,
+      "cm": 1300,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 907945,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 140.16
+        }
+      ],
+      "trend": 140.16,
+      "low": 130,
+      "avg1": 139.54,
+      "avg7": 148.81,
+      "avg30": 162.46,
+      "cm": 140.16,
+      "pc": null,
+      "signal": -8.4
+    },
+    {
+      "id": 907940,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 147.75
+        }
+      ],
+      "trend": 147.75,
+      "low": 80,
+      "avg1": 159.36,
+      "avg7": 148.7,
+      "avg30": 155.44,
+      "cm": 147.75,
+      "pc": null,
+      "signal": -4.3
+    },
+    {
+      "id": 907907,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 116.51
+        }
+      ],
+      "trend": 116.51,
+      "low": 58.99,
+      "avg1": 130,
+      "avg7": 122.86,
+      "avg30": 124.24,
+      "cm": 116.51,
+      "pc": null,
+      "signal": -1.1
+    },
+    {
+      "id": 907902,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 99.85
+        }
+      ],
+      "trend": 99.85,
+      "low": 74.99,
+      "avg1": 101.3,
+      "avg7": 105.38,
+      "avg30": 115.39,
+      "cm": 99.85,
+      "pc": null,
+      "signal": -8.7
+    },
+    {
+      "id": 908142,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 95
+        }
+      ],
+      "trend": 95,
+      "low": 69.99,
+      "avg1": 95,
+      "avg7": 95,
+      "avg30": 95,
+      "cm": 95,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 908147,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 72.13
+        }
+      ],
+      "trend": 72.13,
+      "low": 75,
+      "avg1": 110,
+      "avg7": 75.4,
+      "avg30": 75.4,
+      "cm": 72.13,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 907968,
+      "name": "Magikarp [Expert Splasher]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 68.79
+        }
+      ],
+      "trend": 68.79,
+      "low": 57.5,
+      "avg1": 72.29,
+      "avg7": 73.47,
+      "avg30": 74.41,
+      "cm": 68.79,
+      "pc": null,
+      "signal": -1.3
+    },
+    {
+      "id": 908354,
+      "name": "Mew ex [Memory Helix | Teleportation Burst]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 69.69
+        }
+      ],
+      "trend": 69.69,
+      "low": 45,
+      "avg1": 79.26,
+      "avg7": 73.26,
+      "avg30": 75.11,
+      "cm": 69.69,
+      "pc": null,
+      "signal": -2.5
+    },
+    {
+      "id": 908133,
+      "name": "Pikachu ex [Zip-Zap Frenzy | Thunder]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 70
+        }
+      ],
+      "trend": 70,
+      "low": 30,
+      "avg1": 70,
+      "avg7": 70,
+      "avg30": 70,
+      "cm": 70,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 908315,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 6603,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 61.73
+        }
+      ],
+      "trend": 61.73,
+      "low": 59.99,
+      "avg1": 63.13,
+      "avg7": 64.04,
+      "avg30": 63.57,
+      "cm": 61.73,
+      "pc": null,
+      "signal": 0.7
+    },
+    {
+      "id": 908355,
+      "name": "Gengar ex [Fainting Spell | Chaotic Pain]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 57.13
+        }
+      ],
+      "trend": 57.13,
+      "low": 45,
+      "avg1": 55.53,
+      "avg7": 60.69,
+      "avg30": 59.05,
+      "cm": 57.13,
+      "pc": null,
+      "signal": 2.8
+    },
+    {
+      "id": 908320,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 6603,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 55.32
+        }
+      ],
+      "trend": 55.32,
+      "low": 53,
+      "avg1": 54.28,
+      "avg7": 56.32,
+      "avg30": 56.09,
+      "cm": 55.32,
+      "pc": null,
+      "signal": 0.4
+    },
+    {
+      "id": 908136,
+      "name": "Umbreon ex [Lunatic Claw]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 45.54
+        }
+      ],
+      "trend": 45.54,
+      "low": 49,
+      "avg1": 50,
+      "avg7": 53,
+      "avg30": 53.77,
+      "cm": 45.54,
+      "pc": null,
+      "signal": -1.4
+    },
+    {
+      "id": 908170,
+      "name": "Magikarp [Expert Splasher]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 52.59
+        }
+      ],
+      "trend": 52.59,
+      "low": 55,
+      "avg1": 62.5,
+      "avg7": 52,
+      "avg30": 52,
+      "cm": 52.59,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 907953,
+      "name": "Gengar [Catastrophe | Hurl into Darkness | Cursed Drop | Prime]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 44.63
+        }
+      ],
+      "trend": 44.63,
+      "low": 37.02,
+      "avg1": 47.06,
+      "avg7": 46.05,
+      "avg30": 45.33,
+      "cm": 44.63,
+      "pc": null,
+      "signal": 1.6
+    },
+    {
+      "id": 908134,
+      "name": "Espeon ex [Solar Beatdown]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 28.6
+        }
+      ],
+      "trend": 28.6,
+      "low": 35,
+      "avg1": 35,
+      "avg7": 43.57,
+      "avg30": 43.57,
+      "cm": 28.6,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 907930,
+      "name": "Magikarp [Expert Splasher]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 43.33
+        }
+      ],
+      "trend": 43.33,
+      "low": 28.5,
+      "avg1": 44.2,
+      "avg7": 43.54,
+      "avg30": 45.09,
+      "cm": 43.33,
+      "pc": null,
+      "signal": -3.4
+    },
+    {
+      "id": 907894,
+      "name": "Mew ex [Memory Helix | Teleportation Burst]",
+      "expansion": 6602,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 40.74
+        }
+      ],
+      "trend": 40.74,
+      "low": 29.99,
+      "avg1": 49.85,
+      "avg7": 42.39,
+      "avg30": 41.93,
+      "cm": 40.74,
+      "pc": null,
+      "signal": 1.1
+    },
+    {
+      "id": 907757,
+      "name": "Pikachu ex [Zip-Zap Frenzy | Thunder]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 39.15
+        }
+      ],
+      "trend": 39.15,
+      "low": 30,
+      "avg1": 42.22,
+      "avg7": 42.02,
+      "avg30": 44.38,
+      "cm": 39.15,
+      "pc": null,
+      "signal": -5.3
+    },
+    {
+      "id": 916654,
+      "name": "Mew ex [Memory Helix | Teleportation Burst]",
+      "expansion": 6604,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 38.99
+        }
+      ],
+      "trend": 38.99,
+      "low": 35,
+      "avg1": 38.99,
+      "avg7": 38.99,
+      "avg30": 38.99,
+      "cm": 38.99,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 908353,
+      "name": "Mewtwo ex [Photon Bullets | Psychic Powers]",
+      "expansion": 6601,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 34.67
+        }
+      ],
+      "trend": 34.67,
+      "low": 28,
+      "avg1": 38.93,
+      "avg7": 37.6,
+      "avg30": 39.08,
+      "cm": 34.67,
+      "pc": null,
+      "signal": -3.8
+    },
+    {
+      "id": 821465,
+      "name": "Mew ex [Restart | Genome Hacking]",
+      "expansion": 6328,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 10632.3
+        }
+      ],
+      "trend": 10632.3,
+      "low": 20000,
+      "avg1": 10600,
+      "avg7": 9433.33,
+      "avg30": 9433.33,
+      "cm": 10632.3,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 469999,
+      "name": "Pikachu [Scream]",
+      "expansion": 3324,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 9348.61
+        }
+      ],
+      "trend": 9348.61,
+      "low": 3400,
+      "avg1": 13500,
+      "avg7": 7902.5,
+      "avg30": 4586.22,
+      "cm": 9348.61,
+      "pc": null,
+      "signal": 72.3
+    },
+    {
+      "id": 277498,
+      "name": "Espeon Gold Star [Purple Ray | Psychic Boom]",
+      "expansion": 1617,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 6548.09
+        }
+      ],
+      "trend": 6548.09,
+      "low": 10000,
+      "avg1": 6650,
+      "avg7": 7271.43,
+      "avg30": 3350.42,
+      "cm": 6548.09,
+      "pc": null,
+      "signal": 117.0
+    },
+    {
+      "id": 276510,
+      "name": "Rayquaza Gold Star [Spiral Rush | Holy Star]",
+      "expansion": 1546,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 7019.09
+        }
+      ],
+      "trend": 7019.09,
+      "low": 4950,
+      "avg1": 11050,
+      "avg7": 6313.14,
+      "avg30": 4509.51,
+      "cm": 7019.09,
+      "pc": null,
+      "signal": 40.0
+    },
+    {
+      "id": 277499,
+      "name": "Umbreon Gold Star [Dark Ray | Feint Attack]",
+      "expansion": 1617,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 5933.84
+        }
+      ],
+      "trend": 5933.84,
+      "low": 19999.99,
+      "avg1": 3000,
+      "avg7": 5487,
+      "avg30": 3548.53,
+      "cm": 5933.84,
+      "pc": null,
+      "signal": 54.6
+    },
+    {
+      "id": 275404,
+      "name": "Charizard [Crystal Type | Fireblast | Dragon Tail]",
+      "expansion": 1538,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 4700.42
+        }
+      ],
+      "trend": 4700.42,
+      "low": 550,
+      "avg1": 2700,
+      "avg7": 5269.77,
+      "avg30": 4052.03,
+      "cm": 4700.42,
+      "pc": null,
+      "signal": 30.1
+    },
+    {
+      "id": 783613,
+      "name": "Rayquaza Gold Star [Spiral Rush | Holy Star]",
+      "expansion": 5713,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 6658.33
+        }
+      ],
+      "trend": 6658.33,
+      "low": 18990,
+      "avg1": 3995,
+      "avg7": 4694.29,
+      "avg30": 3938.5,
+      "cm": 6658.33,
+      "pc": null,
+      "signal": 19.2
+    },
+    {
+      "id": 554275,
+      "name": "Mew [Clairvoyance | Psychic]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 5550
+        }
+      ],
+      "trend": 5550,
+      "low": null,
+      "avg1": 5550,
+      "avg7": 4675,
+      "avg30": 4675,
+      "cm": 5550,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 277073,
+      "name": "Mewtwo Gold Star [Energy Absorption | Psychic Star]",
+      "expansion": 1551,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3774.75
+        }
+      ],
+      "trend": 3774.75,
+      "low": 440,
+      "avg1": 2599.9,
+      "avg7": 4642.13,
+      "avg30": 2427.63,
+      "cm": 3774.75,
+      "pc": null,
+      "signal": 91.2
+    },
+    {
+      "id": 554098,
+      "name": "Charizard EX [Stoke | Fire Blast]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 4911.42
+        }
+      ],
+      "trend": 4911.42,
+      "low": 4399.95,
+      "avg1": 2990,
+      "avg7": 4605.71,
+      "avg30": 2810.17,
+      "cm": 4911.42,
+      "pc": null,
+      "signal": 63.9
+    },
+    {
+      "id": 277074,
+      "name": "Pikachu Gold Star [Thundershock | Spring Back]",
+      "expansion": 1551,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 4953.76
+        }
+      ],
+      "trend": 4953.76,
+      "low": 500,
+      "avg1": 4800,
+      "avg7": 4182.38,
+      "avg30": 2921.71,
+      "cm": 4953.76,
+      "pc": null,
+      "signal": 43.1
+    },
+    {
+      "id": 275225,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 1537,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 4634.17
+        }
+      ],
+      "trend": 4634.17,
+      "low": 815,
+      "avg1": 1000,
+      "avg7": 3718.74,
+      "avg30": 3464.24,
+      "cm": 4634.17,
+      "pc": null,
+      "signal": 7.3
+    },
+    {
+      "id": 562359,
+      "name": "Pikachu [Energize | Thunderbolt]",
+      "expansion": 4218,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3694.58
+        }
+      ],
+      "trend": 3694.58,
+      "low": 2499.9,
+      "avg1": 1999.99,
+      "avg7": 3486.28,
+      "avg30": 1928.34,
+      "cm": 3694.58,
+      "pc": null,
+      "signal": 80.8
+    },
+    {
+      "id": 571823,
+      "name": "Gengar [Power of Darkness | Psy Horror]",
+      "expansion": 4170,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3920.14
+        }
+      ],
+      "trend": 3920.14,
+      "low": 5500,
+      "avg1": 2100,
+      "avg7": 3228.57,
+      "avg30": 1958.87,
+      "cm": 3920.14,
+      "pc": null,
+      "signal": 64.8
+    },
+    {
+      "id": 652084,
+      "name": "Lugia [Crystal Type | Psychic | Steam Blast]",
+      "expansion": 5023,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3993.44
+        }
+      ],
+      "trend": 3993.44,
+      "low": 94000,
+      "avg1": 1700,
+      "avg7": 3225,
+      "avg30": 3225,
+      "cm": 3993.44,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 570934,
+      "name": "Mew ex [Mutation | Psy Teleport]",
+      "expansion": 4349,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 6266.44
+        }
+      ],
+      "trend": 6266.44,
+      "low": 19000,
+      "avg1": 8250,
+      "avg7": 3208.33,
+      "avg30": 3208.33,
+      "cm": 6266.44,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 566206,
+      "name": "Lugia [Linear Attack | Hydro Splash]",
+      "expansion": 4274,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3000
+        }
+      ],
+      "trend": 3000,
+      "low": null,
+      "avg1": 3000,
+      "avg7": 3000,
+      "avg30": 3000,
+      "cm": 3000,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 471634,
+      "name": "Pikachu [Thunder Shock]",
+      "expansion": 3324,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2589.54
+        }
+      ],
+      "trend": 2589.54,
+      "low": 3200,
+      "avg1": 2599.95,
+      "avg7": 2974.99,
+      "avg30": 1770.95,
+      "cm": 2589.54,
+      "pc": null,
+      "signal": 68.0
+    },
+    {
+      "id": 277305,
+      "name": "Charizard Gold Star δ Delta Species [Rotating Claws | Dark Swirl]",
+      "expansion": 1553,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3066.74
+        }
+      ],
+      "trend": 3066.74,
+      "low": 900,
+      "avg1": 1300,
+      "avg7": 2965.89,
+      "avg30": 3775.3,
+      "cm": 3066.74,
+      "pc": null,
+      "signal": -21.4
+    },
+    {
+      "id": 571497,
+      "name": "Gengar [Power of Darkness | Psy Horror]",
+      "expansion": 4355,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2320.73
+        }
+      ],
+      "trend": 2320.73,
+      "low": 25000,
+      "avg1": 2000,
+      "avg7": 2914.37,
+      "avg30": 1463.5,
+      "cm": 2320.73,
+      "pc": null,
+      "signal": 99.1
+    },
+    {
+      "id": 653981,
+      "name": "Umbreon [Dark Gaze | Sharp Claws]",
+      "expansion": 5024,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2196.67
+        }
+      ],
+      "trend": 2196.67,
+      "low": 1349.99,
+      "avg1": 3500,
+      "avg7": 2535.71,
+      "avg30": 1059.52,
+      "cm": 2196.67,
+      "pc": null,
+      "signal": 139.3
+    },
+    {
+      "id": 554103,
+      "name": "Pikachu [Celebration Party! | Mega Thunderbolt]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 0.02
+        }
+      ],
+      "trend": 0.02,
+      "low": null,
+      "avg1": 14.9,
+      "avg7": 2430.5,
+      "avg30": 2430.5,
+      "cm": 0.02,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 571197,
+      "name": "Charizard [Tail Smash | Flamethrower]",
+      "expansion": 4353,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2570.63
+        }
+      ],
+      "trend": 2570.63,
+      "low": 3000,
+      "avg1": 2200,
+      "avg7": 2250,
+      "avg30": 2250,
+      "cm": 2570.63,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 573772,
+      "name": "Pikachu [Trading Places | Japan Post Stamp Box]",
+      "expansion": 3214,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2300.43
+        }
+      ],
+      "trend": 2300.43,
+      "low": 1700,
+      "avg1": 1650,
+      "avg7": 2250,
+      "avg30": 3051.96,
+      "cm": 2300.43,
+      "pc": null,
+      "signal": -26.3
+    },
+    {
+      "id": 829971,
+      "name": "Pikachu [Charge | Pika Punch]",
+      "expansion": 6099,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2053.22
+        }
+      ],
+      "trend": 2053.22,
+      "low": 1100,
+      "avg1": 1585,
+      "avg7": 2221.25,
+      "avg30": 2191.26,
+      "cm": 2053.22,
+      "pc": null,
+      "signal": 1.4
+    },
+    {
+      "id": 571897,
+      "name": "Eevee [Chain Reaction | Bite]",
+      "expansion": 4170,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2199
+        }
+      ],
+      "trend": 2199,
+      "low": null,
+      "avg1": 2199,
+      "avg7": 2199,
+      "avg30": 2199,
+      "cm": 2199,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 277306,
+      "name": "Mew Gold Star δ Delta Species [Mimicry | Rainbow Wave]",
+      "expansion": 1553,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1426.71
+        }
+      ],
+      "trend": 1426.71,
+      "low": 699,
+      "avg1": 3999.95,
+      "avg7": 2175.55,
+      "avg30": 3064.06,
+      "cm": 1426.71,
+      "pc": null,
+      "signal": -29.0
+    },
+    {
+      "id": 562550,
+      "name": "Pikachu EX [Iron Tail | Overspark]",
+      "expansion": 3989,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2135.34
+        }
+      ],
+      "trend": 2135.34,
+      "low": 700,
+      "avg1": 640,
+      "avg7": 2074.86,
+      "avg30": 1223.7,
+      "cm": 2135.34,
+      "pc": null,
+      "signal": 69.6
+    },
+    {
+      "id": 275255,
+      "name": "Umbreon [Dark Gaze | Sharp Claws]",
+      "expansion": 1538,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2530.89
+        }
+      ],
+      "trend": 2530.89,
+      "low": 550,
+      "avg1": 1850,
+      "avg7": 2034.87,
+      "avg30": 1801.25,
+      "cm": 2530.89,
+      "pc": null,
+      "signal": 13.0
+    },
+    {
+      "id": 553169,
+      "name": "Pikachu [Thunderbolt]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2101.48
+        }
+      ],
+      "trend": 2101.48,
+      "low": 3199,
+      "avg1": 3600,
+      "avg7": 2030.71,
+      "avg30": 1125.77,
+      "cm": 2101.48,
+      "pc": null,
+      "signal": 80.4
+    },
+    {
+      "id": 562251,
+      "name": "Rayquaza EX [Celestial Roar | Dragon Burst]",
+      "expansion": 4218,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1985
+        }
+      ],
+      "trend": 1985,
+      "low": 14900,
+      "avg1": 1985,
+      "avg7": 1985,
+      "avg30": 1985,
+      "cm": 1985,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 791311,
+      "name": "Pikachu [Random Spark]",
+      "expansion": 5960,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2101.91
+        }
+      ],
+      "trend": 2101.91,
+      "low": 1138.95,
+      "avg1": 999.5,
+      "avg7": 1921.44,
+      "avg30": 1461.21,
+      "cm": 2101.91,
+      "pc": null,
+      "signal": 31.5
+    },
+    {
+      "id": 558476,
+      "name": "Pikachu & Zekrom GX [Full Blitz | Tag Bolt GX]",
+      "expansion": 3851,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1872.34
+        }
+      ],
+      "trend": 1872.34,
+      "low": 500,
+      "avg1": 3500,
+      "avg7": 1861.43,
+      "avg30": 705.88,
+      "cm": 1872.34,
+      "pc": null,
+      "signal": 163.7
+    },
+    {
+      "id": 660224,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 1523,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3096.21
+        }
+      ],
+      "trend": 3096.21,
+      "low": 979,
+      "avg1": 1150,
+      "avg7": 1833.95,
+      "avg30": 2454.76,
+      "cm": 3096.21,
+      "pc": null,
+      "signal": -25.3
+    },
+    {
+      "id": 469994,
+      "name": "Eevee [Scream]",
+      "expansion": 3324,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1702.17
+        }
+      ],
+      "trend": 1702.17,
+      "low": 949.99,
+      "avg1": 999.99,
+      "avg7": 1806.43,
+      "avg30": 1556.11,
+      "cm": 1702.17,
+      "pc": null,
+      "signal": 16.1
+    },
+    {
+      "id": 574273,
+      "name": "Umbreon VMAX [Dark Signal | Max Darkness]",
+      "expansion": 4328,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1865.08
+        }
+      ],
+      "trend": 1865.08,
+      "low": 200,
+      "avg1": 1850,
+      "avg7": 1788.69,
+      "avg30": 1870.83,
+      "cm": 1865.08,
+      "pc": null,
+      "signal": -4.4
+    },
+    {
+      "id": 761891,
+      "name": "Charizard Gold Star δ Delta Species [Rotating Claws | Dark Swirl]",
+      "expansion": 5693,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 2635.46
+        }
+      ],
+      "trend": 2635.46,
+      "low": 8000,
+      "avg1": 2390,
+      "avg7": 1787.56,
+      "avg30": 1764.11,
+      "cm": 2635.46,
+      "pc": null,
+      "signal": 1.3
+    },
+    {
+      "id": 468674,
+      "name": "Pikachu [Thunderbolt]",
+      "expansion": 3324,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1561.18
+        }
+      ],
+      "trend": 1561.18,
+      "low": 899,
+      "avg1": 920,
+      "avg7": 1666.85,
+      "avg30": 871.62,
+      "cm": 1561.18,
+      "pc": null,
+      "signal": 91.2
+    },
+    {
+      "id": 562252,
+      "name": "Giratina EX [Shred | Dragon Pulse]",
+      "expansion": 4218,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1300
+        }
+      ],
+      "trend": 1300,
+      "low": 100000,
+      "avg1": 1300,
+      "avg7": 1650,
+      "avg30": 1650,
+      "cm": 1300,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 573760,
+      "name": "Pikachu Gold Star [Thundershock | Spring Back]",
+      "expansion": 4361,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1789.12
+        }
+      ],
+      "trend": 1789.12,
+      "low": 2399.9,
+      "avg1": 1750,
+      "avg7": 1622.71,
+      "avg30": 875.54,
+      "cm": 1789.12,
+      "pc": null,
+      "signal": 85.3
+    },
+    {
+      "id": 369090,
+      "name": "Gengar & Mimikyu GX [Poltergeist | Horror House GX]",
+      "expansion": 2407,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1350.95
+        }
+      ],
+      "trend": 1350.95,
+      "low": 199.9,
+      "avg1": 499,
+      "avg7": 1614.75,
+      "avg30": 1130.78,
+      "cm": 1350.95,
+      "pc": null,
+      "signal": 42.8
+    },
+    {
+      "id": 761854,
+      "name": "Mew Gold Star δ Delta Species [Mimicry | Rainbow Wave]",
+      "expansion": 5693,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1936.21
+        }
+      ],
+      "trend": 1936.21,
+      "low": 4250,
+      "avg1": 1050,
+      "avg7": 1600,
+      "avg30": 1600,
+      "cm": 1936.21,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 650693,
+      "name": "Charizard [Burning Energy | Scorching Whirlwind]",
+      "expansion": 5021,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1589.76
+        }
+      ],
+      "trend": 1589.76,
+      "low": 499.99,
+      "avg1": 1750,
+      "avg7": 1582.71,
+      "avg30": 697.13,
+      "cm": 1589.76,
+      "pc": null,
+      "signal": 127.0
+    },
+    {
+      "id": 562546,
+      "name": "Charizard EX [Wing Attack | Combustion Blast]",
+      "expansion": 3989,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1292.05
+        }
+      ],
+      "trend": 1292.05,
+      "low": 149.95,
+      "avg1": 2810,
+      "avg7": 1506.79,
+      "avg30": 708.8,
+      "cm": 1292.05,
+      "pc": null,
+      "signal": 112.6
+    },
+    {
+      "id": 449323,
+      "name": "Charizard [Collect Fire | Flame Pillar]",
+      "expansion": 1541,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1446.97
+        }
+      ],
+      "trend": 1446.97,
+      "low": 950,
+      "avg1": 1900,
+      "avg7": 1459.85,
+      "avg30": 993.41,
+      "cm": 1446.97,
+      "pc": null,
+      "signal": 47.0
+    },
+    {
+      "id": 553873,
+      "name": "Rayquaza [Fly | Spiral Rush]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1249.83
+        }
+      ],
+      "trend": 1249.83,
+      "low": 149.99,
+      "avg1": 2050,
+      "avg7": 1459.14,
+      "avg30": 576.51,
+      "cm": 1249.83,
+      "pc": null,
+      "signal": 153.1
+    },
+    {
+      "id": 525200,
+      "name": "Charizard V [Claw Slash | Fire Spin]",
+      "expansion": 3214,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1600
+        }
+      ],
+      "trend": 1600,
+      "low": null,
+      "avg1": 1600,
+      "avg7": 1450,
+      "avg30": 1450,
+      "cm": 1600,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 566248,
+      "name": "Umbreon VMAX [Dark Signal | Max Darkness]",
+      "expansion": 4239,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1927.54
+        }
+      ],
+      "trend": 1927.54,
+      "low": 649.99,
+      "avg1": 600,
+      "avg7": 1441.71,
+      "avg30": 1735.81,
+      "cm": 1927.54,
+      "pc": null,
+      "signal": -16.9
+    },
+    {
+      "id": 573761,
+      "name": "Mewtwo Gold Star [Energy Absorption | Psychic Star]",
+      "expansion": 4361,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1428.69
+        }
+      ],
+      "trend": 1428.69,
+      "low": 1500,
+      "avg1": 1650,
+      "avg7": 1420.71,
+      "avg30": 854.52,
+      "cm": 1428.69,
+      "pc": null,
+      "signal": 66.3
+    },
+    {
+      "id": 668229,
+      "name": "Giratina V [Abyss Seeking | Shred]",
+      "expansion": 5094,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1283.07
+        }
+      ],
+      "trend": 1283.07,
+      "low": 300,
+      "avg1": 294.9,
+      "avg7": 1326.24,
+      "avg30": 1238.32,
+      "cm": 1283.07,
+      "pc": null,
+      "signal": 7.1
+    },
+    {
+      "id": 566221,
+      "name": "Gengar VMAX [Fear and Panic | G-Max Swallow Up]",
+      "expansion": 4241,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1512.23
+        }
+      ],
+      "trend": 1512.23,
+      "low": 500,
+      "avg1": 699,
+      "avg7": 1317.71,
+      "avg30": 1449.15,
+      "cm": 1512.23,
+      "pc": null,
+      "signal": -9.1
+    },
+    {
+      "id": 557905,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 4170,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 696.62
+        }
+      ],
+      "trend": 696.62,
+      "low": 299,
+      "avg1": 610,
+      "avg7": 1297.12,
+      "avg30": 1266.75,
+      "cm": 696.62,
+      "pc": null,
+      "signal": 2.4
+    },
+    {
+      "id": 468714,
+      "name": "Pikachu [Thunderbolt]",
+      "expansion": 3324,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1590.99
+        }
+      ],
+      "trend": 1590.99,
+      "low": 1700,
+      "avg1": 1900,
+      "avg7": 1292.5,
+      "avg30": 1292.5,
+      "cm": 1590.99,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 276281,
+      "name": "Charizard ex [Energy Flame | Slash | Burn Down]",
+      "expansion": 1544,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1727.08
+        }
+      ],
+      "trend": 1727.08,
+      "low": 80,
+      "avg1": 99,
+      "avg7": 1261.55,
+      "avg30": 850.94,
+      "cm": 1727.08,
+      "pc": null,
+      "signal": 48.3
+    },
+    {
+      "id": 654089,
+      "name": "Charizard [Crystal Type | Fireblast | Dragon Tail]",
+      "expansion": 5025,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1473.3
+        }
+      ],
+      "trend": 1473.3,
+      "low": 28500,
+      "avg1": 2500,
+      "avg7": 1253.4,
+      "avg30": 1253.4,
+      "cm": 1473.3,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 554212,
+      "name": "Pikachu [Do The Wave]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1900
+        }
+      ],
+      "trend": 1900,
+      "low": 1490,
+      "avg1": 1900,
+      "avg7": 1250,
+      "avg30": 1250,
+      "cm": 1900,
+      "pc": null,
+      "signal": 0.0
+    },
+    {
+      "id": 563125,
+      "name": "Pikachu [Nuzzle | Quick Attack]",
+      "expansion": 4094,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1515.96
+        }
+      ],
+      "trend": 1515.96,
+      "low": 249.99,
+      "avg1": 700,
+      "avg7": 1250,
+      "avg30": 786.55,
+      "cm": 1515.96,
+      "pc": null,
+      "signal": 58.9
+    },
+    {
+      "id": 570958,
+      "name": "Lugia ex [Wave Veil | Stream Reverse | Psyburn]",
+      "expansion": 4349,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1319.18
+        }
+      ],
+      "trend": 1319.18,
+      "low": 3350,
+      "avg1": 5100,
+      "avg7": 1237,
+      "avg30": 548.48,
+      "cm": 1319.18,
+      "pc": null,
+      "signal": 125.5
+    },
+    {
+      "id": 651970,
+      "name": "Umbreon [Dark Moon | Shadow Bind]",
+      "expansion": 5022,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1292.72
+        }
+      ],
+      "trend": 1292.72,
+      "low": 400,
+      "avg1": 2980,
+      "avg7": 1214.99,
+      "avg30": 740.41,
+      "cm": 1292.72,
+      "pc": null,
+      "signal": 64.1
+    },
+    {
+      "id": 544656,
+      "name": "Umbreon & Darkrai GX [Black Lance | Dark Moon GX]",
+      "expansion": 3776,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1340.34
+        }
+      ],
+      "trend": 1340.34,
+      "low": 229.99,
+      "avg1": 750,
+      "avg7": 1186.99,
+      "avg30": 702.7,
+      "cm": 1340.34,
+      "pc": null,
+      "signal": 68.9
+    },
+    {
+      "id": 553583,
+      "name": "Pikachu [Thunderbolt]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1396.96
+        }
+      ],
+      "trend": 1396.96,
+      "low": 1050,
+      "avg1": 1275,
+      "avg7": 1169.14,
+      "avg30": 821.54,
+      "cm": 1396.96,
+      "pc": null,
+      "signal": 42.3
+    },
+    {
+      "id": 650707,
+      "name": "Gengar [Chaos Move | Hide in Shadows]",
+      "expansion": 5021,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 933.76
+        }
+      ],
+      "trend": 933.76,
+      "low": 420,
+      "avg1": 1100,
+      "avg7": 1143.57,
+      "avg30": 438.56,
+      "cm": 933.76,
+      "pc": null,
+      "signal": 160.8
+    },
+    {
+      "id": 275250,
+      "name": "Gengar [Manipulate | Hydrokinesis]",
+      "expansion": 1538,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 3661.1
+        }
+      ],
+      "trend": 3661.1,
+      "low": 529.99,
+      "avg1": 1000,
+      "avg7": 1129.17,
+      "avg30": 3779.18,
+      "cm": 3661.1,
+      "pc": null,
+      "signal": -70.1
+    },
+    {
+      "id": 560240,
+      "name": "Mewtwo GX [Full Burst | Super Absorption | Psystrike GX]",
+      "expansion": 3931,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1648.43
+        }
+      ],
+      "trend": 1648.43,
+      "low": 565,
+      "avg1": 400,
+      "avg7": 1117.63,
+      "avg30": 1288.57,
+      "cm": 1648.43,
+      "pc": null,
+      "signal": -13.3
+    },
+    {
+      "id": 278848,
+      "name": "Pikachu Lv.16 [Volt Tackle]",
+      "expansion": 1634,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1320.49
+        }
+      ],
+      "trend": 1320.49,
+      "low": 160,
+      "avg1": 254.5,
+      "avg7": 1112,
+      "avg30": 1161.87,
+      "cm": 1320.49,
+      "pc": null,
+      "signal": -4.3
+    },
+    {
+      "id": 562006,
+      "name": "Pikachu [Double Slap | Thunder Shock]",
+      "expansion": 4178,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1070.96
+        }
+      ],
+      "trend": 1070.96,
+      "low": 399.99,
+      "avg1": 1869,
+      "avg7": 1085.55,
+      "avg30": 763.87,
+      "cm": 1070.96,
+      "pc": null,
+      "signal": 42.1
+    },
+    {
+      "id": 554108,
+      "name": "Charizard [Energy Burn | Fire Spin]",
+      "expansion": 4159,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 914.22
+        }
+      ],
+      "trend": 914.22,
+      "low": 600,
+      "avg1": 550,
+      "avg7": 1072.71,
+      "avg30": 673.53,
+      "cm": 914.22,
+      "pc": null,
+      "signal": 59.3
+    },
+    {
+      "id": 277485,
+      "name": "Mew δ Delta Species [Copy | Extra Draw]",
+      "expansion": 1617,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1136.39
+        }
+      ],
+      "trend": 1136.39,
+      "low": 899.98,
+      "avg1": 599,
+      "avg7": 1062,
+      "avg30": 677.56,
+      "cm": 1136.39,
+      "pc": null,
+      "signal": 56.7
+    },
+    {
+      "id": 551541,
+      "name": "Charizard GX [Wing Attack | Crimson Storm | Raging Out GX]",
+      "expansion": 3856,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 1076.25
+        }
+      ],
+      "trend": 1076.25,
+      "low": 199.99,
+      "avg1": 1350,
+      "avg7": 1009.36,
+      "avg30": 551.16,
+      "cm": 1076.25,
+      "pc": null,
+      "signal": 83.1
+    },
+    {
+      "id": 362905,
+      "name": "Charizard [Crystal Type | Fireblast | Dragon Tail]",
+      "expansion": 1538,
+      "history": [
+        {
+          "date": "2026-12-07T01:29:50+0100",
+          "value": 984.98
+        }
+      ],
+      "trend": 984.98,
+      "low": 420.69,
+      "avg1": 399.99,
+      "avg7": 1007.85,
+      "avg30": 577.98,
+      "cm": 984.98,
+      "pc": null,
+      "signal": 74.4
+    }
+  ],
+  "alerts": [
+    "Mew [Psychic | 30C] #909509: media 7d frente a 30d -25.4%",
+    "Pikachu [Scream] #469999: media 7d frente a 30d +72.3%",
+    "Espeon Gold Star [Purple Ray | Psychic Boom] #277498: media 7d frente a 30d +117.0%",
+    "Rayquaza Gold Star [Spiral Rush | Holy Star] #276510: media 7d frente a 30d +40.0%",
+    "Umbreon Gold Star [Dark Ray | Feint Attack] #277499: media 7d frente a 30d +54.6%",
+    "Charizard [Crystal Type | Fireblast | Dragon Tail] #275404: media 7d frente a 30d +30.1%",
+    "Mewtwo Gold Star [Energy Absorption | Psychic Star] #277073: media 7d frente a 30d +91.2%",
+    "Charizard EX [Stoke | Fire Blast] #554098: media 7d frente a 30d +63.9%",
+    "Pikachu Gold Star [Thundershock | Spring Back] #277074: media 7d frente a 30d +43.1%",
+    "Pikachu [Energize | Thunderbolt] #562359: media 7d frente a 30d +80.8%",
+    "Gengar [Power of Darkness | Psy Horror] #571823: media 7d frente a 30d +64.8%",
+    "Pikachu [Thunder Shock] #471634: media 7d frente a 30d +68.0%",
+    "Gengar [Power of Darkness | Psy Horror] #571497: media 7d frente a 30d +99.1%",
+    "Umbreon [Dark Gaze | Sharp Claws] #653981: media 7d frente a 30d +139.3%",
+    "Pikachu [Trading Places | Japan Post Stamp Box] #573772: media 7d frente a 30d -26.3%",
+    "Mew Gold Star δ Delta Species [Mimicry | Rainbow Wave] #277306: media 7d frente a 30d -29.0%",
+    "Pikachu EX [Iron Tail | Overspark] #562550: media 7d frente a 30d +69.6%",
+    "Pikachu [Thunderbolt] #553169: media 7d frente a 30d +80.4%",
+    "Pikachu [Random Spark] #791311: media 7d frente a 30d +31.5%",
+    "Pikachu & Zekrom GX [Full Blitz | Tag Bolt GX] #558476: media 7d frente a 30d +163.7%",
+    "Charizard [Energy Burn | Fire Spin] #660224: media 7d frente a 30d -25.3%",
+    "Pikachu [Thunderbolt] #468674: media 7d frente a 30d +91.2%",
+    "Pikachu Gold Star [Thundershock | Spring Back] #573760: media 7d frente a 30d +85.3%",
+    "Gengar & Mimikyu GX [Poltergeist | Horror House GX] #369090: media 7d frente a 30d +42.8%",
+    "Charizard [Burning Energy | Scorching Whirlwind] #650693: media 7d frente a 30d +127.0%",
+    "Charizard EX [Wing Attack | Combustion Blast] #562546: media 7d frente a 30d +112.6%",
+    "Charizard [Collect Fire | Flame Pillar] #449323: media 7d frente a 30d +47.0%",
+    "Rayquaza [Fly | Spiral Rush] #553873: media 7d frente a 30d +153.1%",
+    "Mewtwo Gold Star [Energy Absorption | Psychic Star] #573761: media 7d frente a 30d +66.3%",
+    "Charizard ex [Energy Flame | Slash | Burn Down] #276281: media 7d frente a 30d +48.3%",
+    "Pikachu [Nuzzle | Quick Attack] #563125: media 7d frente a 30d +58.9%",
+    "Lugia ex [Wave Veil | Stream Reverse | Psyburn] #570958: media 7d frente a 30d +125.5%",
+    "Umbreon [Dark Moon | Shadow Bind] #651970: media 7d frente a 30d +64.1%",
+    "Umbreon & Darkrai GX [Black Lance | Dark Moon GX] #544656: media 7d frente a 30d +68.9%",
+    "Pikachu [Thunderbolt] #553583: media 7d frente a 30d +42.3%",
+    "Gengar [Chaos Move | Hide in Shadows] #650707: media 7d frente a 30d +160.8%",
+    "Gengar [Manipulate | Hydrokinesis] #275250: media 7d frente a 30d -70.1%",
+    "Pikachu [Double Slap | Thunder Shock] #562006: media 7d frente a 30d +42.1%",
+    "Charizard [Energy Burn | Fire Spin] #554108: media 7d frente a 30d +59.3%",
+    "Mew δ Delta Species [Copy | Extra Draw] #277485: media 7d frente a 30d +56.7%",
+    "Charizard GX [Wing Attack | Crimson Storm | Raging Out GX] #551541: media 7d frente a 30d +83.1%",
+    "Charizard [Crystal Type | Fireblast | Dragon Tail] #362905: media 7d frente a 30d +74.4%"
+  ]
+}
