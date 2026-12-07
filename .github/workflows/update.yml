@@ -6,29 +6,49 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: cardcapital-radar
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-
+    environment:
+      name: github-pages
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Preparar Python
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
 
-      - name: Comprobar archivo de mercado
-        run: python -m json.tool market.json > /dev/null
+      - name: Actualizar precios
+        run: python update.py
 
-      - name: Ejecutar motor de precios
+      - name: Guardar historico
         run: |
-          if [ -f update.py ]; then
-            python update.py
-          else
-            echo "Motor de precios pendiente"
+          git config user.name "CardCapital Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add market.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar precios Cardmarket"
+            git push
           fi
+
+      - uses: actions/configure-pages@v5
+
+      - name: Preparar web
+        run: |
+          mkdir -p public
+          cp index.html market.json public/
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - uses: actions/deploy-pages@v4
