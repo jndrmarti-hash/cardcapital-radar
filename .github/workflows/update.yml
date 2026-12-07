@@ -1,0 +1,34 @@
+name: CardCapital Radar
+
+on:
+  schedule:
+    - cron: '18 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Comprobar archivo de mercado
+        run: python -m json.tool market.json > /dev/null
+
+      - name: Ejecutar motor de precios
+        run: |
+          if [ -f update.py ]; then
+            python update.py
+          else
+            echo "Motor de precios pendiente"
+          fi
